@@ -2,15 +2,11 @@ import { useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { Menu, X, Phone } from 'lucide-react';
+import LanguageSelect from './LanguageSelect';
 
 export default function Header() {
-  const { t, i18n } = useTranslation();
+  const { t } = useTranslation();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-
-  const toggleLanguage = () => {
-    const newLang = i18n.language === 'ru' ? 'en' : 'ru';
-    i18n.changeLanguage(newLang);
-  };
 
   const navItems = [
     { path: '/real-estate', label: t('nav.realEstate') },
@@ -59,13 +55,7 @@ export default function Header() {
               <Phone className="w-4 h-4 flex-shrink-0" aria-hidden="true" />
               <span className="font-medium text-sm">+357 99 123 456</span>
             </a>
-            <button
-              onClick={toggleLanguage}
-              className="px-3 py-1 border border-cyprus-navy text-cyprus-navy rounded hover:bg-cyprus-navy hover:text-white transition-colors font-medium focus-visible:ring-2 focus-visible:ring-cyprus-navy focus-visible:ring-offset-2 focus-visible:outline-none"
-              aria-label={`Switch language to ${i18n.language === 'ru' ? 'English' : 'Русский'}`}
-            >
-              {i18n.language === 'ru' ? 'EN' : 'RU'}
-            </button>
+            <LanguageSelect />
             <Link
               to="/contacts"
               className="bg-cyprus-orange text-white px-5 py-2 rounded-lg hover:bg-cyprus-orange/90 transition-colors font-medium text-sm whitespace-nowrap"
@@ -106,13 +96,7 @@ export default function Header() {
                 </NavLink>
               ))}
               <div className="flex items-center gap-4 pt-4 border-t">
-                <button
-                  onClick={toggleLanguage}
-                  className="px-3 py-1 border border-cyprus-navy text-cyprus-navy rounded hover:bg-cyprus-navy hover:text-white transition-colors font-medium focus-visible:ring-2 focus-visible:ring-cyprus-navy focus-visible:ring-offset-2 focus-visible:outline-none"
-                  aria-label={`Switch language to ${i18n.language === 'ru' ? 'English' : 'Русский'}`}
-                >
-                  {i18n.language === 'ru' ? 'EN' : 'RU'}
-                </button>
+                <LanguageSelect />
                 <a href="tel:+35799123456" className="flex items-center gap-2 text-cyprus-navy hover:text-cyprus-orange transition-colors" aria-label="Call us">
                   <Phone className="w-4 h-4" aria-hidden="true" />
                   <span className="font-medium">+357 99 123 456</span>

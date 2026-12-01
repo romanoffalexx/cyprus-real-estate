@@ -51,9 +51,9 @@ export function currencySymbol(currency: Currency): string {
   return CURRENCY_SYMBOLS[currency] ?? CURRENCY_SYMBOLS.EUR;
 }
 
-export function formatPrice(price: number | null, currency: Currency): string {
+export function formatPrice(price: number | null, currency: Currency, locale: string): string {
   if (price === null || !Number.isFinite(price)) return '';
-  return `${currencySymbol(currency)}${new Intl.NumberFormat('ru-RU').format(price)}`;
+  return `${currencySymbol(currency)}${new Intl.NumberFormat(locale).format(price)}`;
 }
 
 export function propertyImage(property: Property): string {

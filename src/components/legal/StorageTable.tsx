@@ -1,4 +1,5 @@
 import { useTranslation } from 'react-i18next';
+import { LANGUAGE_STORAGE_KEY } from '../../i18n';
 
 export default function StorageTable() {
   const { t } = useTranslation();
@@ -9,6 +10,13 @@ export default function StorageTable() {
       category: t('cookie.categoryNecessary'),
       purpose: t('cookie.storageConsent'),
       duration: t('cookie.storageConsentDuration'),
+    },
+    {
+      name: LANGUAGE_STORAGE_KEY,
+      location: 'localStorage',
+      category: t('cookie.categoryNecessary'),
+      purpose: t('cookie.storageLanguage'),
+      duration: t('cookie.storageLanguageDuration'),
     },
     {
       name: 'cyprus.admin.token',

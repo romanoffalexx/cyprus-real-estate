@@ -5,13 +5,13 @@ export default function ExcursionsPage() {
   const { t } = useTranslation();
 
   const excursions = [
-    { id: 1, name: 'Dresden', image: '/images/excursion-berlin.jpg' },
-    { id: 2, name: 'Berlin', image: '/images/excursion-berlin.jpg' },
-    { id: 3, name: 'Paris', image: '/images/excursion-paris.jpg' },
-    { id: 4, name: 'Wien', image: '/images/excursion-budapest.jpg' },
-    { id: 5, name: 'Budapest', image: '/images/excursion-budapest.jpg' },
-    { id: 6, name: 'Bratislava', image: '/images/excursion-paris.jpg' },
-    { id: 7, name: 'оз. Гарда', image: '/images/excursion-lake-garda.jpg' },
+    { id: 1, name: t('excursions.items.dresden'), image: '/images/excursion-berlin.jpg' },
+    { id: 2, name: t('excursions.items.berlin'), image: '/images/excursion-berlin.jpg' },
+    { id: 3, name: t('excursions.items.paris'), image: '/images/excursion-paris.jpg' },
+    { id: 4, name: t('excursions.items.vienna'), image: '/images/excursion-budapest.jpg' },
+    { id: 5, name: t('excursions.items.budapest'), image: '/images/excursion-budapest.jpg' },
+    { id: 6, name: t('excursions.items.bratislava'), image: '/images/excursion-paris.jpg' },
+    { id: 7, name: t('excursions.items.lakeGarda'), image: '/images/excursion-lake-garda.jpg' },
   ];
 
   return (

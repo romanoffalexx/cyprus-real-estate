@@ -10,7 +10,7 @@ import {
   propertyImage,
   type Property,
 } from '../lib/properties';
-import { submitLead } from '../lib/api';
+import { ApiError, submitLead } from '../lib/api';
 import { openCookieSettings, useCookieConsent } from '../lib/consent';
 import { PRIVACY_POLICY_VERSION } from '../lib/legal';
 
@@ -91,7 +91,7 @@ function PropertyView({ slug }: { slug: string }) {
       setSent(true);
       setForm(EMPTY_FORM);
     } catch (error) {
-      setSendError(error instanceof Error ? error.message : t('property.sendError'));
+      setSendError(error instanceof ApiError && error.status === 429 ? t('common.rateLimited') : t('property.sendError'));
     } finally {
       setSending(false);
     }
@@ -226,7 +226,7 @@ function PropertyView({ slug }: { slug: string }) {
               <div className="mt-6 pt-6 border-t border-gray-100">
                 <p className="text-sm text-cyprus-navy/60">{t('property.priceFrom')}</p>
                 <p className="mt-1 text-2xl sm:text-3xl font-bold text-cyprus-navy whitespace-nowrap">
-                  {formatPrice(property.priceFrom, property.currency)}
+                  {formatPrice(property.priceFrom, property.currency, i18n.language)}
                 </p>
               </div>
             )}

@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 import { Send } from 'lucide-react';
-import { submitLead } from '../lib/api';
+import { ApiError, submitLead } from '../lib/api';
 import { PRIVACY_POLICY_VERSION } from '../lib/legal';
 
 const EMPTY_FORM = { name: '', phone: '', email: '', message: '', consent: false, website: '' };
@@ -28,7 +28,7 @@ export default function ContactsPage() {
       setSent(true);
       setFormData(EMPTY_FORM);
     } catch (error) {
-      setSendError(error instanceof Error ? error.message : t('contact.sendError'));
+      setSendError(error instanceof ApiError && error.status === 429 ? t('common.rateLimited') : t('contact.sendError'));
     } finally {
       setSending(false);
     }

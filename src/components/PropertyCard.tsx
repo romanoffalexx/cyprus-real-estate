@@ -8,7 +8,7 @@ interface PropertyCardProps {
 }
 
 export default function PropertyCard({ property }: PropertyCardProps) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
 
   const facts = [
     { label: t('catalog.type'), value: property.type },
@@ -56,7 +56,7 @@ export default function PropertyCard({ property }: PropertyCardProps) {
             <div className="mt-4 sm:mt-6">
               <p className="text-sm sm:text-base text-cyprus-navy">{t('catalog.priceFrom')}</p>
               <p className="mt-1 text-lg sm:text-xl font-bold text-cyprus-navy whitespace-nowrap">
-                {formatPrice(property.priceFrom, property.currency)}
+                {formatPrice(property.priceFrom, property.currency, i18n.language)}
               </p>
             </div>
           )}
