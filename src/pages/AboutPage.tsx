@@ -12,7 +12,7 @@ export default function AboutPage() {
         <div className="bg-white rounded-xl p-8 shadow-card">
           <h2 className="text-2xl font-bold text-cyprus-navy mb-4">EXTRA tour</h2>
           <p className="text-gray-700 mb-6 text-lg">
-            {t('hero.experience')}. {t('about.intro')}
+            {t('about.intro')}
           </p>
           <h3 className="text-xl font-bold text-cyprus-navy mb-4">{t('about.directionsTitle')}</h3>
           <ul className="space-y-2 text-gray-700 mb-6">

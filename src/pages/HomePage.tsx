@@ -55,10 +55,6 @@ export default function HomePage() {
             </p>
             <div className="flex flex-wrap gap-4 md:gap-6 mb-6 md:mb-8 animate-fade-in-up animation-delay-400">
               <div className="flex items-center gap-2">
-                <span className="text-xl md:text-2xl">🌴</span>
-                <span className="text-xs md:text-sm">{t('hero.experience')}</span>
-              </div>
-              <div className="flex items-center gap-2">
                 <span className="text-xl md:text-2xl">✓</span>
                 <span className="text-xs md:text-sm">{t('hero.legal')}</span>
               </div>

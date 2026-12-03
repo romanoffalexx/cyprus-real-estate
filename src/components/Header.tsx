@@ -25,8 +25,8 @@ export default function Header() {
               <span className="text-white font-bold text-xl">E</span>
             </div>
             <div className="flex flex-col">
-              <span className="text-cyprus-navy font-bold text-lg leading-tight">EXTRA</span>
-              <span className="text-cyprus-orange font-semibold text-sm leading-tight">tour</span>
+              <span className="text-cyprus-navy font-bold text-lg leading-tight">Real Estate</span>
+              <span className="text-cyprus-orange font-semibold text-sm leading-tight">Extra</span>
             </div>
           </Link>
 
@@ -51,9 +51,9 @@ export default function Header() {
 
           {/* Right Side */}
           <div className="hidden lg:flex items-center gap-4">
-            <a href="tel:+35799123456" className="flex items-center gap-2 text-cyprus-navy hover:text-cyprus-orange transition-colors whitespace-nowrap" aria-label="Call us">
+            <a href="tel:+420791928888" className="flex items-center gap-2 text-cyprus-navy hover:text-cyprus-orange transition-colors whitespace-nowrap" aria-label="Call us">
               <Phone className="w-4 h-4 flex-shrink-0" aria-hidden="true" />
-              <span className="font-medium text-sm">+357 99 123 456</span>
+              <span className="font-medium text-sm">+420 791 928 888</span>
             </a>
             <LanguageSelect />
             <Link
@@ -97,9 +97,9 @@ export default function Header() {
               ))}
               <div className="flex items-center gap-4 pt-4 border-t">
                 <LanguageSelect />
-                <a href="tel:+35799123456" className="flex items-center gap-2 text-cyprus-navy hover:text-cyprus-orange transition-colors" aria-label="Call us">
+                <a href="tel:+420791928888" className="flex items-center gap-2 text-cyprus-navy hover:text-cyprus-orange transition-colors" aria-label="Call us">
                   <Phone className="w-4 h-4" aria-hidden="true" />
-                  <span className="font-medium">+357 99 123 456</span>
+                  <span className="font-medium">+420 791 928 888</span>
                 </a>
               </div>
             </nav>
