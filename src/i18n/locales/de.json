@@ -76,7 +76,7 @@
   },
   "trips": {
     "title": "Reisen",
-    "subtitle": "Kuratierte Express Travel Reisen nach Zypern",
+    "subtitle": "Kuratierte EXTRA tour Reisen nach Zypern",
     "days": "Tage",
     "book": "Buchen"
   },
@@ -128,7 +128,7 @@
   },
   "excursions": {
     "title": "Ausflüge",
-    "subtitle": "Entdecken Sie Europa mit Express Travel",
+    "subtitle": "Entdecken Sie Europa mit EXTRA tour",
     "items": {
       "dresden": "Dresden",
       "berlin": "Berlin",
@@ -218,7 +218,7 @@
     "preparedHint": "Öffnen Sie mit der Schaltfläche unten die E-Mail in Ihrem Mailprogramm, prüfen Sie den Text und senden Sie sie an den Verantwortlichen.",
     "openEmail": "Mailprogramm öffnen",
     "edit": "Anfrage bearbeiten",
-    "emailSubject": "Anfrage zu personenbezogenen Daten — Express Travel",
+    "emailSubject": "Anfrage zu personenbezogenen Daten — EXTRA tour",
     "privacyNote": "Der Verantwortliche kann vor der Offenlegung oder Löschung von Daten einen Identitätsnachweis verlangen.",
     "rights": {
       "access": "Auskunft über meine personenbezogenen Daten",

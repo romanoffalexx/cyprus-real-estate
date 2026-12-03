@@ -3,14 +3,14 @@ import type { LegalDocument } from './types';
 
 export const privacy: LegalDocument = {
   title: 'Zásady ochrany osobních údajů',
-  updated: '24. listopadu 2026',
+  updated: '1. ledna 2027',
   intro:
-    'Tyto zásady vysvětlují, jaké údaje Express Travel zpracovává, když používáte web, k čemu jsou potřeba, jaká právní základa se použijí a jak uplatnit svá práva. Pro návštěvníky z Evropského hospodářského prostoru (EHP) se použije nařízení GDPR a vnitrostátní předpisy.',
+    'Tyto zásady vysvětlují, jaké údaje EXTRA tour zpracovává, když používáte web, k čemu jsou potřeba, jaká právní základa se použijí a jak uplatnit svá práva. Pro návštěvníky z Evropského hospodářského prostoru (EHP) se použije nařízení GDPR a vnitrostátní předpisy.',
   sections: [
     {
       title: '1. Provozovatel (správce údajů) a kontaktní údaje',
       paragraphs: [
-        `Provozovatelem webu je Express Travel. Adres pro doručování: ${OPERATOR_ADDRESS}.`,
+        `Provozovatelem webu je EXTRA tour. Adres pro doručování: ${OPERATOR_ADDRESS}.`,
         `Dotazy týkající se zpracování osobních údajů a uplatnění práv: ${PRIVACY_EMAIL}.`,
       ],
     },
@@ -44,7 +44,7 @@ export const privacy: LegalDocument = {
     {
       title: '5. Příjemci údajů',
       bullets: [
-        'Pověření administrátoři Express Travel, kteří zobrazují a mažou poptávky přes chráněnou sekci webu.',
+        'Pověření administrátoři EXTRA tour, kteří zobrazují a mažou poptávky přes chráněnou sekci webu.',
         'Poskytovatelé infrastruktury, kteří požadavky zpracovávají výhradně pro provoz a ochranu webu. Konkrétní poskytovatele a smluvní podmínky musí provozovatel evidovat ve vnitřním seznamu.',
         'OpenStreetMap — pouze pokud povolíte načtení interaktivní mapy.',
         'Veřejné orgány — tam, kde je zpřístupnění údajů uloženo zákonem.',
@@ -110,7 +110,7 @@ export const privacy: LegalDocument = {
 
 export const cookie: LegalDocument = {
   title: 'Zásady používání souborů cookie a lokálního úložiště',
-  updated: '24. listopadu 2026',
+  updated: '1. ledna 2027',
   intro:
     'Web používá lokální úložiště prohlížeče k uložení vaší volby a k udržení chráněné administrátorské relace. Web neobsahuje reklamní pixely, webovou analytiku ani marketingové cookies.',
   sections: [
@@ -146,7 +146,7 @@ export const cookie: LegalDocument = {
     {
       title: '5. Externí mapa',
       paragraphs: [
-        'Mapa je vkládána z openstreetmap.org. Express Travel neřídí cookies ani zpracování údajů tohoto poskytovatele. Před povolením mapy zvažte pravidla OpenStreetMap; její odmítnutí neomezuje přístup k ostatním informacím o nemovitosti.',
+        'Mapa je vkládána z openstreetmap.org. EXTRA tour neřídí cookies ani zpracování údajů tohoto poskytovatele. Před povolením mapy zvažte pravidla OpenStreetMap; její odmítnutí neomezuje přístup k ostatním informacím o nemovitosti.',
       ],
     },
     {

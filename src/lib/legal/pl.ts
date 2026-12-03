@@ -3,14 +3,14 @@ import type { LegalDocument } from './types';
 
 export const privacy: LegalDocument = {
   title: 'Polityka prywatności',
-  updated: '24 listopada 2026',
+  updated: '1 stycznia 2027',
   intro:
-    'Niniejsza polityka wyjaśnia, jakie dane Express Travel przetwarza podczas korzystania ze strony, w jakim celu są one potrzebne, na jakich podstawach prawnych oraz w jaki sposób można realizować swoje prawa. Dla odwiedzających z Europejskiego Obszaru Gospodarczego (EOG) zastosowanie mają Ogólne rozporządzenie o ochronie danych (RODO) oraz przepisy krajowe.',
+    'Niniejsza polityka wyjaśnia, jakie dane EXTRA tour przetwarza podczas korzystania ze strony, w jakim celu są one potrzebne, na jakich podstawach prawnych oraz w jaki sposób można realizować swoje prawa. Dla odwiedzających z Europejskiego Obszaru Gospodarczego (EOG) zastosowanie mają Ogólne rozporządzenie o ochronie danych (RODO) oraz przepisy krajowe.',
   sections: [
     {
       title: '1. Administrator i dane kontaktowe',
       paragraphs: [
-        `Administratorem strony jest Express Travel. Adres korespondencyjny: ${OPERATOR_ADDRESS}.`,
+        `Administratorem strony jest EXTRA tour. Adres korespondencyjny: ${OPERATOR_ADDRESS}.`,
         `W sprawach przetwarzania danych osobowych oraz realizacji praw: ${PRIVACY_EMAIL}.`,
       ],
     },
@@ -44,7 +44,7 @@ export const privacy: LegalDocument = {
     {
       title: '5. Odbiorcy danych',
       bullets: [
-        'Upoważnieni administratorzy Express Travel, którzy przeglądają i usuwają zapytania przez chroniony panel strony.',
+        'Upoważnieni administratorzy EXTRA tour, którzy przeglądają i usuwają zapytania przez chroniony panel strony.',
         'Dostawcy infrastruktury przetwarzający zapytania wyłącznie na potrzeby działania i ochrony strony. Konkretni dostawcy oraz warunki umowne muszą być odnotowane w wewnętrznym rejestrze administratora.',
         'OpenStreetMap — wyłącznie jeśli wyrażą Państwo zgodę na wczytanie mapy interaktywnej.',
         'Organy publiczne — jeżeli ujawnienie danych wymaga prawo.',
@@ -110,7 +110,7 @@ export const privacy: LegalDocument = {
 
 export const cookie: LegalDocument = {
   title: 'Polityka cookie i pamięci lokalnej',
-  updated: '24 listopada 2026',
+  updated: '1 stycznia 2027',
   intro:
     'Strona korzysta z pamięci lokalnej przeglądarki, aby zapamiętać Państwa wybór oraz utrzymać chronioną sesję administratora. Na stronie nie ma pikseli reklamowych, narzędzi analityki webowej ani cookie marketingowych.',
   sections: [
@@ -146,7 +146,7 @@ export const cookie: LegalDocument = {
     {
       title: '5. Zewnętrzna mapa',
       paragraphs: [
-        'Mapa jest osadzana z openstreetmap.org. Express Travel nie kontroluje cookie ani przetwarzania danych przez tego dostawcę. Przed włączeniem mapy prosimy wziąć pod uwagę zasady OpenStreetMap; odmowa nie ogranicza dostępu do pozostałych informacji o nieruchomości.',
+        'Mapa jest osadzana z openstreetmap.org. EXTRA tour nie kontroluje cookie ani przetwarzania danych przez tego dostawcę. Przed włączeniem mapy prosimy wziąć pod uwagę zasady OpenStreetMap; odmowa nie ogranicza dostępu do pozostałych informacji o nieruchomości.',
       ],
     },
     {

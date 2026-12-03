@@ -1,6 +1,6 @@
-# Cyprus Real Estate - Express Travel
+# Cyprus Real Estate - EXTRA tour
 
-Сайт недвижимости на Кипре от компании Express Travel.
+Сайт недвижимости на Кипре от компании EXTRA tour.
 
 ## Возможности
 
@@ -48,4 +48,4 @@ npm run build
 
 ## Лицензия
 
-© 2024 Express Travel. Все права защищены.
+© 2024 EXTRA tour. Все права защищены.

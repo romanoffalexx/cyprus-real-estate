@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { openCookieSettings } from '../lib/consent';
+import { OPERATOR_ADDRESS } from '../lib/legal';
 
 const CURRENT_YEAR = new Date().getFullYear();
 
@@ -18,8 +19,8 @@ export default function Footer() {
                 <span className="text-cyprus-navy font-bold text-xl">E</span>
               </div>
               <div className="flex flex-col">
-                <span className="font-bold text-lg leading-tight">Express</span>
-                <span className="text-cyprus-orange font-semibold text-sm leading-tight">Travel</span>
+                <span className="font-bold text-lg leading-tight">EXTRA</span>
+                <span className="text-cyprus-orange font-semibold text-sm leading-tight">tour</span>
               </div>
             </div>
             <p className="text-gray-300 text-sm">
@@ -50,15 +51,15 @@ export default function Footer() {
             <h3 className="font-semibold mb-4">{t('footer.contacts')}</h3>
             <ul className="space-y-2 text-sm text-gray-300">
               <li>+357 99 123 456</li>
-              <li>info@express-travel.com</li>
-              <li>Cyprus, Limassol</li>
+              <li>extra-estate@seznam.cz</li>
+              <li>{OPERATOR_ADDRESS}</li>
             </ul>
           </div>
         </div>
 
         <div className="border-t border-white/10 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-gray-300">
-            © {CURRENT_YEAR} Express Travel. {t('footer.rights')}.
+            © {CURRENT_YEAR} EXTRA tour. {t('footer.rights')}.
           </p>
           <nav className="flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-gray-300">
             <Link to="/privacy" className="hover:text-white transition-colors">

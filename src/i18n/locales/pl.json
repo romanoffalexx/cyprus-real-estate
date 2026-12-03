@@ -76,7 +76,7 @@
   },
   "trips": {
     "title": "Wycieczki",
-    "subtitle": "Autorskie wycieczki Express Travel na Cypr",
+    "subtitle": "Autorskie wycieczki EXTRA tour na Cypr",
     "days": "dni",
     "book": "Zarezerwuj"
   },
@@ -128,7 +128,7 @@
   },
   "excursions": {
     "title": "Wycieczki",
-    "subtitle": "Odkryj Europę z Express Travel",
+    "subtitle": "Odkryj Europę z EXTRA tour",
     "items": {
       "dresden": "Drezno",
       "berlin": "Berlin",
@@ -218,7 +218,7 @@
     "preparedHint": "Użyj przycisku poniżej, aby otworzyć wiadomość w aplikacji pocztowej, sprawdź treść i wyślij ją do administratora.",
     "openEmail": "Otwórz aplikację pocztową",
     "edit": "Edytuj zapytanie",
-    "emailSubject": "Zapytanie dotyczące danych osobowych — Express Travel",
+    "emailSubject": "Zapytanie dotyczące danych osobowych — EXTRA tour",
     "privacyNote": "Administrator może poprosić o potwierdzenie tożsamości przed ujawnieniem lub usunięciem danych.",
     "rights": {
       "access": "Dostęp do moich danych osobowych",

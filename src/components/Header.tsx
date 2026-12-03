@@ -25,8 +25,8 @@ export default function Header() {
               <span className="text-white font-bold text-xl">E</span>
             </div>
             <div className="flex flex-col">
-              <span className="text-cyprus-navy font-bold text-lg leading-tight">Express</span>
-              <span className="text-cyprus-orange font-semibold text-sm leading-tight">Travel</span>
+              <span className="text-cyprus-navy font-bold text-lg leading-tight">EXTRA</span>
+              <span className="text-cyprus-orange font-semibold text-sm leading-tight">tour</span>
             </div>
           </Link>
 

@@ -76,7 +76,7 @@
   },
   "trips": {
     "title": "Tours",
-    "subtitle": "Express Travel curated tours to Cyprus",
+    "subtitle": "EXTRA tour curated tours to Cyprus",
     "days": "days",
     "book": "Book"
   },
@@ -128,7 +128,7 @@
   },
   "excursions": {
     "title": "Excursions",
-    "subtitle": "Discover Europe with Express Travel",
+    "subtitle": "Discover Europe with EXTRA tour",
     "items": {
       "dresden": "Dresden",
       "berlin": "Berlin",
@@ -218,7 +218,7 @@
     "preparedHint": "Use the button below to open the email in your mail application, review the text and send it to the operator.",
     "openEmail": "Open mail application",
     "edit": "Edit request",
-    "emailSubject": "Personal data request — Express Travel",
+    "emailSubject": "Personal data request — EXTRA tour",
     "privacyNote": "The operator may ask you to verify your identity before disclosing or erasing data.",
     "rights": {
       "access": "Access to my personal data",

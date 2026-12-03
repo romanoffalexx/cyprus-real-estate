@@ -10,7 +10,7 @@ export default function AboutPage() {
           {t('nav.aboutCompany')}
         </h1>
         <div className="bg-white rounded-xl p-8 shadow-card">
-          <h2 className="text-2xl font-bold text-cyprus-navy mb-4">Express Travel</h2>
+          <h2 className="text-2xl font-bold text-cyprus-navy mb-4">EXTRA tour</h2>
           <p className="text-gray-700 mb-6 text-lg">
             {t('hero.experience')}. {t('about.intro')}
           </p>

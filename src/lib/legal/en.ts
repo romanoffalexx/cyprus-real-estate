@@ -3,14 +3,14 @@ import type { LegalDocument } from './types';
 
 export const privacy: LegalDocument = {
   title: 'Privacy Policy',
-  updated: '24 November 2026',
+  updated: '1 January 2027',
   intro:
-    'This policy explains what data Express Travel processes when you use the website, why it is needed, the legal bases used, and how to exercise your rights. For visitors in the European Economic Area, the General Data Protection Regulation (GDPR) and national law apply.',
+    'This policy explains what data EXTRA tour processes when you use the website, why it is needed, the legal bases used, and how to exercise your rights. For visitors in the European Economic Area, the General Data Protection Regulation (GDPR) and national law apply.',
   sections: [
     {
       title: '1. Controller and contact details',
       paragraphs: [
-        `The website operator is Express Travel. Postal address: ${OPERATOR_ADDRESS}.`,
+        `The website operator is EXTRA tour. Postal address: ${OPERATOR_ADDRESS}.`,
         `For data-processing questions and rights requests: ${PRIVACY_EMAIL}.`,
       ],
     },
@@ -44,7 +44,7 @@ export const privacy: LegalDocument = {
     {
       title: '5. Recipients',
       bullets: [
-        'Authorised Express Travel administrators who review and delete enquiries through the protected website area.',
+        'Authorised EXTRA tour administrators who review and delete enquiries through the protected website area.',
         'Infrastructure providers processing requests solely to operate and protect the website. The operator must record specific providers and contractual terms internally.',
         'OpenStreetMap — only if you enable the interactive map.',
         'Public authorities — where disclosure is required by law.',
@@ -110,7 +110,7 @@ export const privacy: LegalDocument = {
 
 export const cookie: LegalDocument = {
   title: 'Cookie and Local Storage Policy',
-  updated: '24 November 2026',
+  updated: '1 January 2027',
   intro:
     'The website uses browser local storage to remember your choice and to maintain a protected administrative session. The website has no advertising pixels, web analytics or marketing cookies.',
   sections: [
@@ -146,7 +146,7 @@ export const cookie: LegalDocument = {
     {
       title: '5. External map',
       paragraphs: [
-        'The map is embedded from openstreetmap.org. Express Travel does not control that provider’s cookies or data processing. Consider the OpenStreetMap rules before enabling the map; refusing it does not restrict access to other property information.',
+        'The map is embedded from openstreetmap.org. EXTRA tour does not control that provider’s cookies or data processing. Consider the OpenStreetMap rules before enabling the map; refusing it does not restrict access to other property information.',
       ],
     },
     {

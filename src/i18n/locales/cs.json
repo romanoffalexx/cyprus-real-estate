@@ -76,7 +76,7 @@
   },
   "trips": {
     "title": "Zájezdy",
-    "subtitle": "Autorské zájezdy Express Travel na Kypr",
+    "subtitle": "Autorské zájezdy EXTRA tour na Kypr",
     "days": "dní",
     "book": "Rezervovat"
   },
@@ -128,7 +128,7 @@
   },
   "excursions": {
     "title": "Exkurze",
-    "subtitle": "Objevte Evropu s Express Travel",
+    "subtitle": "Objevte Evropu s EXTRA tour",
     "items": {
       "dresden": "Drážďany",
       "berlin": "Berlín",
@@ -218,7 +218,7 @@
     "preparedHint": "Tlačítkem níže otevřete email ve své poštovní aplikaci, zkontrolujte text a pošlete ho provozovateli.",
     "openEmail": "Otevřít poštovní aplikaci",
     "edit": "Upravit žádost",
-    "emailSubject": "Žádost k osobním údajům — Express Travel",
+    "emailSubject": "Žádost k osobním údajům — EXTRA tour",
     "privacyNote": "Provozovatel může před poskytnutím nebo vymazáním údajů požadovat ověření totožnosti.",
     "rights": {
       "access": "Přístup k mým osobním údajům",
